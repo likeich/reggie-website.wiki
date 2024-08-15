@@ -15,7 +15,7 @@ Users are advised not to include sensitive or confidential details in their quer
 
 
 **Public Regulations Only:**
-The regulations that Reggie.Bot has access to are all completely public. CAC-restricted regulations are not included in the file search function.
+The regulations that Reggie.Bot has access to are all completely public, provided from the [Army Publishing Directorate](https://armypubs.army.mil/). CAC-restricted regulations are not included in the file search function.
 
 
 **Queries:**
