@@ -1,5 +1,3 @@
-**Privacy Policy**
-
 This privacy policy applies to the Reggie.Bot app and website (hereby referred to as "Application") that was created by Kyle Eichlin and Wesley Eichlin (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
 
 **Information Collection and Use**
