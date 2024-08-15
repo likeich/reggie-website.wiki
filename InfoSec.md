@@ -1,5 +1,3 @@
-### InfoSec Disclaimer
-
 **User Data:**
 Reggie.Bot does not collect any personal information from users beyond standard website access statistics provided by PythonAnywhere. No additional user data is stored or processed.
 
