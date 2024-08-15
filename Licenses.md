@@ -1,6 +1,6 @@
 
-### Dependency License Report
-### Apache License, Version 2.0
+#### Dependency License Report
+#### Apache License, Version 2.0
 
 **1** **Group:** `androidx.activity` **Name:** `activity-compose` **Version:** `1.9.1` 
 - **POM Project URL**: [https://developer.android.com/jetpack/androidx/releases/activity#1.9.1](https://developer.android.com/jetpack/androidx/releases/activity#1.9.1)
@@ -58,7 +58,7 @@
 - **POM Project URL**: [https://github.com/Kotlin/kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization)
 - **POM License**: Apache License, Version 2.0 - [https://www.apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0)
 
-### MIT License
+#### MIT License
 
 **15** **Group:** `cafe.adriel.voyager` **Name:** `voyager-navigator` **Version:** `1.1.0-alpha04` 
 - **POM Project URL**: [https://github.com/adrielcafe/voyager](https://github.com/adrielcafe/voyager)
