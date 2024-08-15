@@ -1,6 +1,6 @@
 
-## Dependency License Report
-## Apache License, Version 2.0
+### Dependency License Report
+### Apache License, Version 2.0
 
 **1** **Group:** `androidx.activity` **Name:** `activity-compose` **Version:** `1.9.1` 
 > - **POM Project URL**: [https://developer.android.com/jetpack/androidx/releases/activity#1.9.1](https://developer.android.com/jetpack/androidx/releases/activity#1.9.1)
