@@ -5,8 +5,7 @@ Reggie.Bot is a GPT-4o-powered search engine for US Army Regulations. Reggie has
 #### Donate
 Reggie.Bot costs the developers money for every question asked and does not sell any data or display ads. Please donate to keep the site running and finance future development.
 
-[![Image](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/thekyle)
-Updated
+### [Support me on Ko-fi](https://ko-fi.com/thekyle)
 
 #### Tips for Better Answers
 1. If you know what regulations cover your question, mention them.
