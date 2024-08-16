@@ -1,5 +1,3 @@
-
-#### Dependency License Report
 #### Apache License, Version 2.0
 
 **1** **Group:** `androidx.activity` **Name:** `activity-compose` **Version:** `1.9.1` 
