@@ -1,6 +1,6 @@
 #### What is Reggie.Bot?
 
-Reggie.Bot is a GPT-4o-powered search engine for US Army Regulations. Reggie has access to every publically available regulation on ArmyPubs and can search all of them in seconds to find the information you need. Reggie then provides access to URLs to download the regulations to search for more details.
+Reggie.Bot is a GPT-4o-powered search engine for US Army Regulations. Reggie has access to every publically available regulation from the [Army Publishing Directorate](https://armypubs.army.mil/) and can search all of them in seconds to find the information you need. Reggie then provides access to URLs to download the regulations to search for more details.
 
 #### Donate
 Reggie.Bot costs the developers money for every question asked and does not sell any data or display ads. Please donate to keep the site running and finance future development.
