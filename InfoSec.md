@@ -1,5 +1,5 @@
 **User Data:**
-Reggie.Bot does not collect any personal information from users beyond standard website access statistics provided by PythonAnywhere.com and  [Google Analytics](https://www.google.com/policies/privacy/partners/). No additional user data is stored or processed.
+Reggie.Bot does not collect any personal information from users beyond standard website access statistics provided by PythonAnywhere.com and  [Google Analytics](https://www.google.com/policies/privacy/partners/).
 
 
 **Security Measures:**
