@@ -4,7 +4,7 @@
 {"title":"iPERMS (Interactive Personnel Electronic Records Management System)","url":"https://iperms.army.mil","emoji":"📂","description":"Access and manage your official military personnel records online."}
 {"title":"Military OneSource","url":"https://www.militaryonesource.mil","emoji":"🌐","description":"A resource for military members and families offering support and information."}
 {"title":"MEDPROS (Medical Protection System)","url":"https://medpros.mods.army.mil","emoji":"🩺","description":"Track and manage your medical readiness status and health information."}
-{"title":"Clothing Record","url":"https://ism.army.mil/ism/SelfServiceServlet?nav.nav_id=ssMyClothing","emoji":"👕","description":"Access and manage your Army clothing and individual equipment records."}
+{"title":"Clothing Record","url":"https://ism.army.mil/ism/SelfServiceServlet","emoji":"👕","description":"Access and manage your Army clothing and individual equipment records."}
 {"title":"ArmyIgnitED","url":"https://www.armyignited.army.mil","emoji":"🎓","description":"Access Army education and training resources, manage your educational benefits, and enroll in courses."}
 {"title":"Microsoft Teams","url":"https://dod.teams.microsoft.us/","emoji":"💬","description":"Collaborate and communicate with your team through chat, video calls, and file sharing."}
 {"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰","description":"Stay informed with the latest news and updates from the U.S. Army."}
