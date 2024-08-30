@@ -1,3 +1,4 @@
+{"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧"}
 {"title":"AKO (Army Knowledge Online)","url":"https://ako.army.mil","emoji":"💻"}
 {"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰"}
 {"title":"Military OneSource","url":"https://www.militaryonesource.mil","emoji":"🌐"}
