@@ -21,5 +21,5 @@
 {"title":"JAGCNet","url":"https://www.jagcnet.army.mil","emoji":"⚖️","description":"Legal resources and information for the U.S. Army JAG Corps."}
 {"title":"U.S. Army Acquisition Support Center","url":"https://asc.army.mil","emoji":"📊","description":"Support and resources for Army acquisition professionals."}
 {"title":"United States Military Academy West Point","url":"https://www.westpoint.edu","emoji":"🏫","description":"Official site of the U.S. Military Academy at West Point."}
-{"title":"The Army Chaplain Corps","url":"https://www.army.mil/chaplaincorps","emoji":"🙏","description":"Spiritual and moral support services provided by the Army Chaplain Corps."}
+{"title":"The Army Chaplain Corps","url":"https://www.army.mil/chaplaincorps","emoji":"☦️","description":"Religious and moral support services provided by the Army Chaplain Corps."}
 {"title":"PMCS (Preventive Maintenance Checks and Services)","url":"https://pmcs.swf.army.mil/","emoji":"🔧","description":"Access the Army's PMCS system for maintaining equipment and vehicles."}
