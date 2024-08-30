@@ -1,26 +1,26 @@
-{"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧"}
-{"title":"AKO (Army Knowledge Online)","url":"https://ako.army.mil","emoji":"💻"}
-{"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰"}
-{"title":"Military OneSource","url":"https://www.militaryonesource.mil","emoji":"🌐"}
-{"title":"DFAS (Defense Finance and Accounting Service)","url":"https://www.dfas.mil","emoji":"💵"}
-{"title":"MyPay","url":"https://mypay.dfas.mil","emoji":"💲"}
-{"title":"TRICARE","url":"https://www.tricare.mil","emoji":"🏥"}
-{"title":"The Army Reserves","url":"https://www.usar.army.mil","emoji":"🏋️‍♂️"}
-{"title":"Army Fitness Calculator","url":"https://www.army.mil/acftcalculator","emoji":"⚖️"}
-{"title":"GoArmy","url":"https://www.goarmy.com","emoji":"🎖️"}
-{"title":"The Army National Guard","url":"https://www.nationalguard.com","emoji":"🛡️"}
-{"title":"U.S. Department of Defense","url":"https://www.defense.gov","emoji":"🛡️"}
-{"title":"Veterans Affairs (VA)","url":"https://www.va.gov","emoji":"🇺🇸"}
-{"title":"Army Publications Directorate","url":"https://armypubs.army.mil","emoji":"📚"}
-{"title":"Military Pay Charts","url":"https://militarypay.defense.gov","emoji":"💰"}
-{"title":"Army Benefits Center - Civilian","url":"https://portal.chra.army.mil/abc","emoji":"🏢"}
-{"title":"Army Reserve Careers","url":"https://www.usar.army.mil/ARCG","emoji":"👨‍✈️"}
-{"title":"The United States Army Homepage","url":"https://www.army.mil","emoji":"🌍"}
-{"title":"Army Family and MWR Programs","url":"https://www.armymwr.com","emoji":"🏡"}
-{"title":"MilitaryCAC","url":"https://militarycac.com","emoji":"🔐"}
-{"title":"HRC (Human Resources Command)","url":"https://www.hrc.army.mil","emoji":"👤"}
-{"title":"JAGCNet","url":"https://www.jagcnet.army.mil","emoji":"⚖️"}
-{"title":"U.S. Army Acquisition Support Center","url":"https://asc.army.mil","emoji":"📊"}
-{"title":"United States Military Academy West Point","url":"https://www.westpoint.edu","emoji":"🏫"}
-{"title":"The Army Chaplain Corps","url":"https://www.army.mil/chaplaincorps","emoji":"🙏"}
-{"title":"Army Times Jobs","url":"https://www.armytimesjobs.com","emoji":"🔍"}
+{"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧","description":"Access your official military email account securely online."}
+{"title":"AKO (Army Knowledge Online)","url":"https://ako.army.mil","emoji":"💻","description":"A central online hub for U.S. Army information and services."}
+{"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰","description":"Stay informed with the latest news and updates from the U.S. Army."}
+{"title":"Military OneSource","url":"https://www.militaryonesource.mil","emoji":"🌐","description":"A resource for military members and families offering support and information."}
+{"title":"DFAS (Defense Finance and Accounting Service)","url":"https://www.dfas.mil","emoji":"💵","description":"Manage your military pay and benefits with DFAS services."}
+{"title":"MyPay","url":"https://mypay.dfas.mil","emoji":"💲","description":"Securely access and manage your pay information online."}
+{"title":"TRICARE","url":"https://www.tricare.mil","emoji":"🏥","description":"Healthcare program for service members, retirees, and their families."}
+{"title":"The Army Reserves","url":"https://www.usar.army.mil","emoji":"🏋️‍♂️","description":"Information and resources for U.S. Army Reserve soldiers."}
+{"title":"Army Fitness Calculator","url":"https://www.army.mil/acftcalculator","emoji":"⚖️","description":"Calculate your fitness scores using the official Army calculator."}
+{"title":"GoArmy","url":"https://www.goarmy.com","emoji":"🎖️","description":"Learn about Army careers, enlistment, and opportunities."}
+{"title":"The Army National Guard","url":"https://www.nationalguard.com","emoji":"🛡️","description":"Explore the National Guard and find out how to serve your community and country."}
+{"title":"U.S. Department of Defense","url":"https://www.defense.gov","emoji":"🛡️","description":"Official site of the U.S. Department of Defense with news and resources."}
+{"title":"Veterans Affairs (VA)","url":"https://www.va.gov","emoji":"🇺🇸","description":"Access benefits and services for U.S. military veterans."}
+{"title":"Army Publications Directorate","url":"https://armypubs.army.mil","emoji":"📚","description":"Find Army regulations, forms, and publications."}
+{"title":"Military Pay Charts","url":"https://militarypay.defense.gov","emoji":"💰","description":"View official military pay charts and related resources."}
+{"title":"Army Benefits Center - Civilian","url":"https://portal.chra.army.mil/abc","emoji":"🏢","description":"Manage your civilian employment benefits in the Army."}
+{"title":"Army Reserve Careers","url":"https://www.usar.army.mil/ARCG","emoji":"👨‍✈️","description":"Explore career opportunities within the Army Reserve."}
+{"title":"The United States Army Homepage","url":"https://www.army.mil","emoji":"🌍","description":"The official homepage of the United States Army."}
+{"title":"Army Family and MWR Programs","url":"https://www.armymwr.com","emoji":"🏡","description":"Support services for Army families and morale, welfare, and recreation programs."}
+{"title":"MilitaryCAC","url":"https://militarycac.com","emoji":"🔐","description":"A guide to using your CAC card for military and personal access."}
+{"title":"HRC (Human Resources Command)","url":"https://www.hrc.army.mil","emoji":"👤","description":"Manage your Army career through the Human Resources Command."}
+{"title":"JAGCNet","url":"https://www.jagcnet.army.mil","emoji":"⚖️","description":"Legal resources and information for the U.S. Army JAG Corps."}
+{"title":"U.S. Army Acquisition Support Center","url":"https://asc.army.mil","emoji":"📊","description":"Support and resources for Army acquisition professionals."}
+{"title":"United States Military Academy West Point","url":"https://www.westpoint.edu","emoji":"🏫","description":"Official site of the U.S. Military Academy at West Point."}
+{"title":"The Army Chaplain Corps","url":"https://www.army.mil/chaplaincorps","emoji":"🙏","description":"Spiritual and moral support services provided by the Army Chaplain Corps."}
+{"title":"Army Times Jobs","url":"https://www.armytimesjobs.com","emoji":"🔍","description":"Search for military-related jobs and career opportunities."}
