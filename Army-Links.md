@@ -1,5 +1,4 @@
 {"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧","description":"Access your official military email account securely online."}
-{"title":"AKO (Army Knowledge Online)","url":"https://ako.army.mil","emoji":"💻","description":"A central online hub for U.S. Army information and services."}
 {"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰","description":"Stay informed with the latest news and updates from the U.S. Army."}
 {"title":"Military OneSource","url":"https://www.militaryonesource.mil","emoji":"🌐","description":"A resource for military members and families offering support and information."}
 {"title":"DFAS (Defense Finance and Accounting Service)","url":"https://www.dfas.mil","emoji":"💵","description":"Manage your military pay and benefits with DFAS services."}
