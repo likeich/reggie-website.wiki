@@ -1,8 +1,9 @@
 {"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧","description":"Access your official military email account securely online."}
 {"title":"MyPay","url":"https://mypay.dfas.mil","emoji":"💲","description":"Securely access and manage your pay information online."}
 {"title":"IPPS-A (Integrated Personnel and Pay System - Army)","url":"https://hr.ippsa.army.mil","emoji":"💼","description":"Access the Army's personnel and pay system for managing soldier records."}
-{"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰","description":"Stay informed with the latest news and updates from the U.S. Army."}
+{"title":"iPERMS (Interactive Personnel Electronic Records Management System)","url":"https://iperms.army.mil","emoji":"📂","description":"Access and manage your official military personnel records online."}
 {"title":"Military OneSource","url":"https://www.militaryonesource.mil","emoji":"🌐","description":"A resource for military members and families offering support and information."}
+{"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰","description":"Stay informed with the latest news and updates from the U.S. Army."}
 {"title":"DFAS (Defense Finance and Accounting Service)","url":"https://www.dfas.mil","emoji":"💵","description":"Manage your military pay and benefits with DFAS services."}
 {"title":"TRICARE","url":"https://www.tricare.mil","emoji":"🏥","description":"Healthcare program for service members, retirees, and their families."}
 {"title":"The Army Reserves","url":"https://www.usar.army.mil","emoji":"🏋️‍♂️","description":"Information and resources for U.S. Army Reserve soldiers."}
