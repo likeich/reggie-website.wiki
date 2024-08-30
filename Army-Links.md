@@ -6,7 +6,6 @@
 {"title":"DFAS (Defense Finance and Accounting Service)","url":"https://www.dfas.mil","emoji":"💵","description":"Manage your military pay and benefits with DFAS services."}
 {"title":"TRICARE","url":"https://www.tricare.mil","emoji":"🏥","description":"Healthcare program for service members, retirees, and their families."}
 {"title":"The Army Reserves","url":"https://www.usar.army.mil","emoji":"🏋️‍♂️","description":"Information and resources for U.S. Army Reserve soldiers."}
-{"title":"Army Fitness Calculator","url":"https://www.army.mil/acftcalculator","emoji":"⚖️","description":"Calculate your fitness scores using the official Army calculator."}
 {"title":"GoArmy","url":"https://www.goarmy.com","emoji":"🎖️","description":"Learn about Army careers, enlistment, and opportunities."}
 {"title":"The Army National Guard","url":"https://www.nationalguard.com","emoji":"🛡️","description":"Explore the National Guard and find out how to serve your community and country."}
 {"title":"U.S. Department of Defense","url":"https://www.defense.gov","emoji":"🛡️","description":"Official site of the U.S. Department of Defense with news and resources."}
