@@ -78,6 +78,18 @@
         "url": "https://emilpo.ahrs.army.mil",
         "emoji": "🗂️",
         "description": "Access and manage personnel information for soldiers in the U.S. Army."
+      },
+      {
+        "title": "ATN (Army Training Network)",
+        "url": "https://atn.army.mil",
+        "emoji": "🎯",
+        "description": "Access resources and tools for Army training and professional development."
+      },
+      {
+        "title": "JKO (Joint Knowledge Online)",
+        "url": "https://jkodirect.jten.mil",
+        "emoji": "📚",
+        "description": "Access online training and education resources for military personnel."
       }
     ]
   },
@@ -222,6 +234,12 @@
         "url": "https://eflipl.army.mil",
         "emoji": "🔍",
         "description": "Manage and submit financial liability investigations of property loss electronically."
+      },
+      {
+        "title": "CAR (Central Army Registry)",
+        "url": "https://rdl.train.army.mil/catalog/dashboard",
+        "emoji": "📋",
+        "description": "Access and manage Army training and doctrinal publications."
       }
     ]
   },
@@ -254,14 +272,14 @@
       {
         "title": "The Army Chaplain Corps",
         "url": "https://www.army.mil/chaplaincorps",
-        "emoji": "☦️",
+        "emoji": "🙏",
         "description": "Religious and moral support services provided by the Army Chaplain Corps."
       },
       {
-        "title": "Religious Support Office",
-        "url": "https://www.army.mil/chaplaincorps",
-        "emoji": "🙏",
-        "description": "Find religious services and support through the Army’s Religious Support Office."
+        "title": "Find a Church",
+        "url": "https://orthodoxyinamerica.org/",
+        "emoji": "☦️",
+        "description": "Locate churches and religious services across America, offering spiritual support and resources for your faith journey."
       }
     ]
   }
