@@ -209,6 +209,12 @@
         "url": "https://asc.army.mil",
         "emoji": "📊",
         "description": "Support and resources for Army acquisition professionals."
+      },
+      {
+        "title": "PIEE (Procurement Integrated Enterprise Environment)",
+        "url": "https://piee.eb.mil/",
+        "emoji": "💼",
+        "description": "Access the procurement and enterprise support system for managing contracts and acquisitions."
       }
     ]
   },
