@@ -122,7 +122,7 @@
       {
         "title": "Suicide Prevention",
         "url": "https://www.armyresilience.army.mil/suicide-prevention/",
-        "emoji": "🛡️",
+        "emoji": "❤️",
         "description": "Access resources and support for suicide prevention in the Army."
       }
     ]
