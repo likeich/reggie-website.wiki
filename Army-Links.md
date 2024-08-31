@@ -66,6 +66,18 @@
         "url": "https://www.hrc.army.mil",
         "emoji": "👤",
         "description": "Manage your Army career through the Human Resources Command."
+      },
+      {
+        "title": "DEERS (Defense Enrollment Eligibility Reporting System)",
+        "url": "https://milconnect.dmdc.osd.mil",
+        "emoji": "📋",
+        "description": "Manage your personal and family member information for military benefits eligibility."
+      },
+      {
+        "title": "eMILPO (Electronic Military Personnel Office)",
+        "url": "https://emilpo.ahrs.army.mil",
+        "emoji": "🗂️",
+        "description": "Access and manage personnel information for soldiers in the U.S. Army."
       }
     ]
   },
@@ -111,6 +123,18 @@
         "url": "https://www.armymwr.com",
         "emoji": "🏡",
         "description": "Support services for Army families and morale, welfare, and recreation programs."
+      },
+      {
+        "title": "Army Community Service (ACS)",
+        "url": "https://home.army.mil/imcom/index.php/customers/army-community-service",
+        "emoji": "🏘️",
+        "description": "Provides a wide range of support services to help soldiers and their families with everyday life."
+      },
+      {
+        "title": "Military Crisis Line",
+        "url": "https://www.veteranscrisisline.net/get-help/military-crisis-line",
+        "emoji": "☎️",
+        "description": "Confidential support and assistance for service members and veterans in crisis."
       }
     ]
   },
@@ -226,6 +250,12 @@
         "url": "https://www.army.mil/chaplaincorps",
         "emoji": "☦️",
         "description": "Religious and moral support services provided by the Army Chaplain Corps."
+      },
+      {
+        "title": "Religious Support Office",
+        "url": "https://www.army.mil/chaplaincorps",
+        "emoji": "🙏",
+        "description": "Find religious services and support through the Army’s Religious Support Office."
       }
     ]
   }
