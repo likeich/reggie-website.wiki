@@ -1,3 +1,4 @@
+Common Links
 {"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧","description":"Access your official military email account securely online."}
 {"title":"MyPay","url":"https://mypay.dfas.mil","emoji":"💲","description":"Securely access and manage your pay information online."}
 {"title":"IPPS-A (Integrated Personnel and Pay System - Army)","url":"https://hr.ippsa.army.mil","emoji":"💼","description":"Access the Army's personnel and pay system for managing soldier records."}
@@ -7,6 +8,7 @@
 {"title":"Clothing Record","url":"https://ism.army.mil/ism/SelfServiceServlet","emoji":"👕","description":"Access and manage your Army clothing and individual equipment records."}
 {"title":"ArmyIgnitED","url":"https://www.armyignited.army.mil","emoji":"🎓","description":"Access Army education and training resources, manage your educational benefits, and enroll in courses."}
 {"title":"Microsoft Teams","url":"https://dod.teams.microsoft.us/","emoji":"💬","description":"Collaborate and communicate with your team through chat, video calls, and file sharing."}
+Other
 {"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰","description":"Stay informed with the latest news and updates from the U.S. Army."}
 {"title":"DFAS (Defense Finance and Accounting Service)","url":"https://www.dfas.mil","emoji":"💵","description":"Manage your military pay and benefits with DFAS services."}
 {"title":"TRICARE","url":"https://www.tricare.mil","emoji":"🏥","description":"Healthcare program for service members, retirees, and their families."}
