@@ -170,6 +170,18 @@
         "url": "https://www.va.gov",
         "emoji": "💌",
         "description": "Access benefits and services for U.S. military veterans."
+      },
+      {
+        "title": "AKOffline",
+        "url": "https://akoffline.us/",
+        "emoji": "🌐",
+        "description": "A comprehensive resource for Army knowledge and tools, available offline."
+      },
+      {
+        "title": "ArmyLinks",
+        "url": "https://armylinks.com/",
+        "emoji": "🔗",
+        "description": "A curated list of essential Army links and resources for easy access."
       }
     ]
   },
