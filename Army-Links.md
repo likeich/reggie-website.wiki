@@ -216,6 +216,12 @@
         "url": "https://militarycac.com",
         "emoji": "🔐",
         "description": "A guide to using your CAC card for military and personal access."
+      },
+      {
+        "title": "EFLIPL (Electronic Financial Liability Investigation of Property Loss)",
+        "url": "https://eflipl.army.mil",
+        "emoji": "🔍",
+        "description": "Manage and submit financial liability investigations of property loss electronically."
       }
     ]
   },
