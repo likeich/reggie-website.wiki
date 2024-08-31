@@ -156,7 +156,7 @@
       {
         "title": "Veterans Affairs (VA)",
         "url": "https://www.va.gov",
-        "emoji": "🇺🇸",
+        "emoji": "💌",
         "description": "Access benefits and services for U.S. military veterans."
       }
     ]
