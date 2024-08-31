@@ -1,32 +1,38 @@
-Common Links
-{"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧","description":"Access your official military email account securely online."}
-{"title":"MyPay","url":"https://mypay.dfas.mil","emoji":"💲","description":"Securely access and manage your pay information online."}
-{"title":"IPPS-A (Integrated Personnel and Pay System - Army)","url":"https://hr.ippsa.army.mil","emoji":"💼","description":"Access the Army's personnel and pay system for managing soldier records."}
-{"title":"iPERMS (Interactive Personnel Electronic Records Management System)","url":"https://iperms.army.mil","emoji":"📂","description":"Access and manage your official military personnel records online."}
-{"title":"Military OneSource","url":"https://www.militaryonesource.mil","emoji":"🌐","description":"A resource for military members and families offering support and information."}
-{"title":"MEDPROS (Medical Protection System)","url":"https://medpros.mods.army.mil","emoji":"🩺","description":"Track and manage your medical readiness status and health information."}
-{"title":"Clothing Record","url":"https://ism.army.mil/ism/SelfServiceServlet","emoji":"👕","description":"Access and manage your Army clothing and individual equipment records."}
-{"title":"ArmyIgnitED","url":"https://www.armyignited.army.mil","emoji":"🎓","description":"Access Army education and training resources, manage your educational benefits, and enroll in courses."}
-{"title":"Microsoft Teams","url":"https://dod.teams.microsoft.us/","emoji":"💬","description":"Collaborate and communicate with your team through chat, video calls, and file sharing."}
-Other
-{"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰","description":"Stay informed with the latest news and updates from the U.S. Army."}
-{"title":"DFAS (Defense Finance and Accounting Service)","url":"https://www.dfas.mil","emoji":"💵","description":"Manage your military pay and benefits with DFAS services."}
-{"title":"TRICARE","url":"https://www.tricare.mil","emoji":"🏥","description":"Healthcare program for service members, retirees, and their families."}
-{"title":"The Army Reserves","url":"https://www.usar.army.mil","emoji":"🏋️‍♂️","description":"Information and resources for U.S. Army Reserve soldiers."}
-{"title":"GoArmy","url":"https://www.goarmy.com","emoji":"🎖️","description":"Learn about Army careers, enlistment, and opportunities."}
-{"title":"The Army National Guard","url":"https://www.nationalguard.com","emoji":"🛡️","description":"Explore the National Guard and find out how to serve your community and country."}
-{"title":"U.S. Department of Defense","url":"https://www.defense.gov","emoji":"🛡️","description":"Official site of the U.S. Department of Defense with news and resources."}
-{"title":"Veterans Affairs (VA)","url":"https://www.va.gov","emoji":"🇺🇸","description":"Access benefits and services for U.S. military veterans."}
-{"title":"Army Publications Directorate","url":"https://armypubs.army.mil","emoji":"📚","description":"Find Army regulations, forms, and publications."}
-{"title":"Military Pay Charts","url":"https://militarypay.defense.gov","emoji":"💰","description":"View official military pay charts and related resources."}
-{"title":"Army Benefits Center - Civilian","url":"https://portal.chra.army.mil/abc","emoji":"🏢","description":"Manage your civilian employment benefits in the Army."}
-{"title":"Army Reserve Careers","url":"https://www.usar.army.mil/ARCG","emoji":"👨‍✈️","description":"Explore career opportunities within the Army Reserve."}
-{"title":"The United States Army Homepage","url":"https://www.army.mil","emoji":"🌍","description":"The official homepage of the United States Army."}
-{"title":"Army Family and MWR Programs","url":"https://www.armymwr.com","emoji":"🏡","description":"Support services for Army families and morale, welfare, and recreation programs."}
-{"title":"MilitaryCAC","url":"https://militarycac.com","emoji":"🔐","description":"A guide to using your CAC card for military and personal access."}
-{"title":"HRC (Human Resources Command)","url":"https://www.hrc.army.mil","emoji":"👤","description":"Manage your Army career through the Human Resources Command."}
-{"title":"JAGCNet","url":"https://www.jagcnet.army.mil","emoji":"⚖️","description":"Legal resources and information for the U.S. Army JAG Corps."}
-{"title":"U.S. Army Acquisition Support Center","url":"https://asc.army.mil","emoji":"📊","description":"Support and resources for Army acquisition professionals."}
-{"title":"United States Military Academy West Point","url":"https://www.westpoint.edu","emoji":"🏫","description":"Official site of the U.S. Military Academy at West Point."}
-{"title":"The Army Chaplain Corps","url":"https://www.army.mil/chaplaincorps","emoji":"☦️","description":"Religious and moral support services provided by the Army Chaplain Corps."}
-{"title":"PMCS (Preventive Maintenance Checks and Services)","url":"https://pmcs.swf.army.mil/","emoji":"🔧","description":"Access the Army's PMCS system for maintaining equipment and vehicles."}
+{
+  "common": [
+    {"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧","description":"Access your official military email account securely online."},
+    {"title":"MyPay","url":"https://mypay.dfas.mil","emoji":"💲","description":"Securely access and manage your pay information online."},
+    {"title":"IPPS-A (Integrated Personnel and Pay System - Army)","url":"https://hr.ippsa.army.mil","emoji":"💼","description":"Access the Army's personnel and pay system for managing soldier records."},
+    {"title":"iPERMS (Interactive Personnel Electronic Records Management System)","url":"https://iperms.army.mil","emoji":"📂","description":"Access and manage your official military personnel records online."},
+    {"title":"Military OneSource","url":"https://www.militaryonesource.mil","emoji":"🌐","description":"A resource for military members and families offering support and information."},
+    {"title":"MEDPROS (Medical Protection System)","url":"https://medpros.mods.army.mil","emoji":"🩺","description":"Track and manage your medical readiness status and health information."},
+    {"title":"Clothing Record","url":"https://ism.army.mil/ism/SelfServiceServlet","emoji":"👕","description":"Access and manage your Army clothing and individual equipment records."},
+    {"title":"ArmyIgnitED","url":"https://www.armyignited.army.mil","emoji":"🎓","description":"Access Army education and training resources, manage your educational benefits, and enroll in courses."},
+    {"title":"Microsoft Teams","url":"https://dod.teams.microsoft.us/","emoji":"💬","description":"Collaborate and communicate with your team through chat, video calls, and file sharing."}
+  ],
+  "news": [
+    {"title":"Army Times","url":"https://www.armytimes.com","emoji":"📰","description":"Stay informed with the latest news and updates from the U.S. Army."},
+    {"title":"U.S. Department of Defense","url":"https://www.defense.gov","emoji":"🛡️","description":"Official site of the U.S. Department of Defense with news and resources."},
+    {"title":"Veterans Affairs (VA)","url":"https://www.va.gov","emoji":"🇺🇸","description":"Access benefits and services for U.S. military veterans."}
+  ],
+  "other": [
+    {"title":"DFAS (Defense Finance and Accounting Service)","url":"https://www.dfas.mil","emoji":"💵","description":"Manage your military pay and benefits with DFAS services."},
+    {"title":"TRICARE","url":"https://www.tricare.mil","emoji":"🏥","description":"Healthcare program for service members, retirees, and their families."},
+    {"title":"The Army Reserves","url":"https://www.usar.army.mil","emoji":"🏋️‍♂️","description":"Information and resources for U.S. Army Reserve soldiers."},
+    {"title":"GoArmy","url":"https://www.goarmy.com","emoji":"🎖️","description":"Learn about Army careers, enlistment, and opportunities."},
+    {"title":"The Army National Guard","url":"https://www.nationalguard.com","emoji":"🛡️","description":"Explore the National Guard and find out how to serve your community and country."},
+    {"title":"Army Publications Directorate","url":"https://armypubs.army.mil","emoji":"📚","description":"Find Army regulations, forms, and publications."},
+    {"title":"Military Pay Charts","url":"https://militarypay.defense.gov","emoji":"💰","description":"View official military pay charts and related resources."},
+    {"title":"Army Benefits Center - Civilian","url":"https://portal.chra.army.mil/abc","emoji":"🏢","description":"Manage your civilian employment benefits in the Army."},
+    {"title":"Army Reserve Careers","url":"https://www.usar.army.mil/ARCG","emoji":"👨‍✈️","description":"Explore career opportunities within the Army Reserve."},
+    {"title":"The United States Army Homepage","url":"https://www.army.mil","emoji":"🌍","description":"The official homepage of the United States Army."},
+    {"title":"Army Family and MWR Programs","url":"https://www.armymwr.com","emoji":"🏡","description":"Support services for Army families and morale, welfare, and recreation programs."},
+    {"title":"MilitaryCAC","url":"https://militarycac.com","emoji":"🔐","description":"A guide to using your CAC card for military and personal access."},
+    {"title":"HRC (Human Resources Command)","url":"https://www.hrc.army.mil","emoji":"👤","description":"Manage your Army career through the Human Resources Command."},
+    {"title":"JAGCNet","url":"https://www.jagcnet.army.mil","emoji":"⚖️","description":"Legal resources and information for the U.S. Army JAG Corps."},
+    {"title":"U.S. Army Acquisition Support Center","url":"https://asc.army.mil","emoji":"📊","description":"Support and resources for Army acquisition professionals."},
+    {"title":"United States Military Academy West Point","url":"https://www.westpoint.edu","emoji":"🏫","description":"Official site of the U.S. Military Academy at West Point."},
+    {"title":"The Army Chaplain Corps","url":"https://www.army.mil/chaplaincorps","emoji":"☦️","description":"Religious and moral support services provided by the Army Chaplain Corps."},
+    {"title":"PMCS (Preventive Maintenance Checks and Services)","url":"https://pmcs.swf.army.mil/","emoji":"🔧","description":"Access the Army's PMCS system for maintaining equipment and vehicles."}
+  ]
+}
