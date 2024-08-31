@@ -59,7 +59,57 @@
     ]
   },
   {
-    "categoryName": "News",
+    "categoryName": "Personnel and Records Management",
+    "links": [
+      {
+        "title": "HRC (Human Resources Command)",
+        "url": "https://www.hrc.army.mil",
+        "emoji": "👤",
+        "description": "Manage your Army career through the Human Resources Command."
+      }
+    ]
+  },
+  {
+    "categoryName": "Pay and Finance",
+    "links": [
+      {
+        "title": "DFAS (Defense Finance and Accounting Service)",
+        "url": "https://www.dfas.mil",
+        "emoji": "💵",
+        "description": "Manage your military pay and benefits with DFAS services."
+      },
+      {
+        "title": "Military Pay Charts",
+        "url": "https://militarypay.defense.gov",
+        "emoji": "💰",
+        "description": "View official military pay charts and related resources."
+      }
+    ]
+  },
+  {
+    "categoryName": "Health and Medical Readiness",
+    "links": [
+      {
+        "title": "TRICARE",
+        "url": "https://www.tricare.mil",
+        "emoji": "🏥",
+        "description": "Healthcare program for service members, retirees, and their families."
+      }
+    ]
+  },
+  {
+    "categoryName": "Resources and Support",
+    "links": [
+      {
+        "title": "Army Family and MWR Programs",
+        "url": "https://www.armymwr.com",
+        "emoji": "🏡",
+        "description": "Support services for Army families and morale, welfare, and recreation programs."
+      }
+    ]
+  },
+  {
+    "categoryName": "News and Information",
     "links": [
       {
         "title": "Army Times",
@@ -82,55 +132,13 @@
     ]
   },
   {
-    "categoryName": "Other",
+    "categoryName": "Careers and Opportunities",
     "links": [
-      {
-        "title": "DFAS (Defense Finance and Accounting Service)",
-        "url": "https://www.dfas.mil",
-        "emoji": "💵",
-        "description": "Manage your military pay and benefits with DFAS services."
-      },
-      {
-        "title": "TRICARE",
-        "url": "https://www.tricare.mil",
-        "emoji": "🏥",
-        "description": "Healthcare program for service members, retirees, and their families."
-      },
-      {
-        "title": "The Army Reserves",
-        "url": "https://www.usar.army.mil",
-        "emoji": "🏋️‍♂️",
-        "description": "Information and resources for U.S. Army Reserve soldiers."
-      },
       {
         "title": "GoArmy",
         "url": "https://www.goarmy.com",
         "emoji": "🎖️",
         "description": "Learn about Army careers, enlistment, and opportunities."
-      },
-      {
-        "title": "The Army National Guard",
-        "url": "https://www.nationalguard.com",
-        "emoji": "🛡️",
-        "description": "Explore the National Guard and find out how to serve your community and country."
-      },
-      {
-        "title": "Army Publications Directorate",
-        "url": "https://armypubs.army.mil",
-        "emoji": "📚",
-        "description": "Find Army regulations, forms, and publications."
-      },
-      {
-        "title": "Military Pay Charts",
-        "url": "https://militarypay.defense.gov",
-        "emoji": "💰",
-        "description": "View official military pay charts and related resources."
-      },
-      {
-        "title": "Army Benefits Center - Civilian",
-        "url": "https://portal.chra.army.mil/abc",
-        "emoji": "🏢",
-        "description": "Manage your civilian employment benefits in the Army."
       },
       {
         "title": "Army Reserve Careers",
@@ -139,29 +147,28 @@
         "description": "Explore career opportunities within the Army Reserve."
       },
       {
-        "title": "The United States Army Homepage",
-        "url": "https://www.army.mil",
-        "emoji": "🌍",
-        "description": "The official homepage of the United States Army."
+        "title": "The Army Reserves",
+        "url": "https://www.usar.army.mil",
+        "emoji": "🏋️‍♂️",
+        "description": "Information and resources for U.S. Army Reserve soldiers."
       },
       {
-        "title": "Army Family and MWR Programs",
-        "url": "https://www.armymwr.com",
-        "emoji": "🏡",
-        "description": "Support services for Army families and morale, welfare, and recreation programs."
+        "title": "The Army National Guard",
+        "url": "https://www.nationalguard.com",
+        "emoji": "🛡️",
+        "description": "Explore the National Guard and find out how to serve your community and country."
       },
       {
-        "title": "MilitaryCAC",
-        "url": "https://militarycac.com",
-        "emoji": "🔐",
-        "description": "A guide to using your CAC card for military and personal access."
-      },
-      {
-        "title": "HRC (Human Resources Command)",
-        "url": "https://www.hrc.army.mil",
-        "emoji": "👤",
-        "description": "Manage your Army career through the Human Resources Command."
-      },
+        "title": "United States Military Academy West Point",
+        "url": "https://www.westpoint.edu",
+        "emoji": "🏫",
+        "description": "Official site of the U.S. Military Academy at West Point."
+      }
+    ]
+  },
+  {
+    "categoryName": "Legal and Regulatory",
+    "links": [
       {
         "title": "JAGCNet",
         "url": "https://www.jagcnet.army.mil",
@@ -169,28 +176,44 @@
         "description": "Legal resources and information for the U.S. Army JAG Corps."
       },
       {
-        "title": "U.S. Army Acquisition Support Center",
-        "url": "https://asc.army.mil",
-        "emoji": "📊",
-        "description": "Support and resources for Army acquisition professionals."
+        "title": "Army Publications Directorate",
+        "url": "https://armypubs.army.mil",
+        "emoji": "📚",
+        "description": "Find Army regulations, forms, and publications."
       },
       {
-        "title": "United States Military Academy West Point",
-        "url": "https://www.westpoint.edu",
-        "emoji": "🏫",
-        "description": "Official site of the U.S. Military Academy at West Point."
-      },
-      {
-        "title": "The Army Chaplain Corps",
-        "url": "https://www.army.mil/chaplaincorps",
-        "emoji": "☦️",
-        "description": "Religious and moral support services provided by the Army Chaplain Corps."
-      },
+        "title": "MilitaryCAC",
+        "url": "https://militarycac.com",
+        "emoji": "🔐",
+        "description": "A guide to using your CAC card for military and personal access."
+      }
+    ]
+  },
+  {
+    "categoryName": "Maintenance and Technical Support",
+    "links": [
       {
         "title": "PMCS (Preventive Maintenance Checks and Services)",
         "url": "https://pmcs.swf.army.mil/",
         "emoji": "🔧",
         "description": "Access the Army's PMCS system for maintaining equipment and vehicles."
+      },
+      {
+        "title": "U.S. Army Acquisition Support Center",
+        "url": "https://asc.army.mil",
+        "emoji": "📊",
+        "description": "Support and resources for Army acquisition professionals."
+      }
+    ]
+  },
+  {
+    "categoryName": "Religious Support",
+    "links": [
+      {
+        "title": "The Army Chaplain Corps",
+        "url": "https://www.army.mil/chaplaincorps",
+        "emoji": "☦️",
+        "description": "Religious and moral support services provided by the Army Chaplain Corps."
       }
     ]
   }
