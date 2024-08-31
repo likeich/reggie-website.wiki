@@ -94,6 +94,12 @@
         "url": "https://www.tricare.mil",
         "emoji": "🏥",
         "description": "Healthcare program for service members, retirees, and their families."
+      },
+      {
+        "title": "Suicide Prevention",
+        "url": "https://www.armyresilience.army.mil/suicide-prevention/",
+        "emoji": "🛡️",
+        "description": "Access resources and support for suicide prevention in the Army."
       }
     ]
   },
