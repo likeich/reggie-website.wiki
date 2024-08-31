@@ -291,7 +291,7 @@
         "title": "Find a Church",
         "url": "https://orthodoxyinamerica.org/",
         "emoji": "☦️",
-        "description": "Locate churches and religious services across America, offering spiritual support and resources for your faith journey."
+        "description": "Locate churches and religious services across America."
       }
     ]
   }
