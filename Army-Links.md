@@ -1,4 +1,4 @@
-{
+[
   "common": [
     {"title":"Military Email","url":"https://webmail.apps.mil/mail/","emoji":"📧","description":"Access your official military email account securely online."},
     {"title":"MyPay","url":"https://mypay.dfas.mil","emoji":"💲","description":"Securely access and manage your pay information online."},
@@ -35,4 +35,4 @@
     {"title":"The Army Chaplain Corps","url":"https://www.army.mil/chaplaincorps","emoji":"☦️","description":"Religious and moral support services provided by the Army Chaplain Corps."},
     {"title":"PMCS (Preventive Maintenance Checks and Services)","url":"https://pmcs.swf.army.mil/","emoji":"🔧","description":"Access the Army's PMCS system for maintaining equipment and vehicles."}
   ]
-}
+]
