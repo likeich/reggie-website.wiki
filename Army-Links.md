@@ -1,298 +1,43 @@
-[
-  {
-    "categoryName": "Common",
-    "links": [
-      {
-        "title": "Military Email",
-        "url": "https://webmail.apps.mil/mail/",
-        "emoji": "📧",
-        "description": "Access your official military email account securely online."
-      },
-      {
-        "title": "MyPay",
-        "url": "https://mypay.dfas.mil",
-        "emoji": "💲",
-        "description": "Securely access and manage your pay information online."
-      },
-      {
-        "title": "IPPS-A (Integrated Personnel and Pay System - Army)",
-        "url": "https://hr.ippsa.army.mil",
-        "emoji": "💼",
-        "description": "Access the Army's personnel and pay system for managing soldier records."
-      },
-      {
-        "title": "iPERMS (Interactive Personnel Electronic Records Management System)",
-        "url": "https://iperms.army.mil",
-        "emoji": "📂",
-        "description": "Access and manage your official military personnel records online."
-      },
-      {
-        "title": "Military OneSource",
-        "url": "https://www.militaryonesource.mil",
-        "emoji": "🌐",
-        "description": "A resource for military members and families offering support and information."
-      },
-      {
-        "title": "MEDPROS (Medical Protection System)",
-        "url": "https://medpros.mods.army.mil",
-        "emoji": "🩺",
-        "description": "Track and manage your medical readiness status and health information."
-      },
-      {
-        "title": "Clothing Record",
-        "url": "https://ism.army.mil/ism/SelfServiceServlet",
-        "emoji": "👕",
-        "description": "Access and manage your Army clothing and individual equipment records."
-      },
-      {
-        "title": "ArmyIgnitED",
-        "url": "https://www.armyignited.army.mil",
-        "emoji": "🎓",
-        "description": "Access Army education and training resources, manage your educational benefits, and enroll in courses."
-      },
-      {
-        "title": "Microsoft Teams",
-        "url": "https://dod.teams.microsoft.us/",
-        "emoji": "💬",
-        "description": "Collaborate and communicate with your team through chat, video calls, and file sharing."
-      }
-    ]
-  },
-  {
-    "categoryName": "Personnel and Records Management",
-    "links": [
-      {
-        "title": "HRC (Human Resources Command)",
-        "url": "https://www.hrc.army.mil",
-        "emoji": "👤",
-        "description": "Manage your Army career through the Human Resources Command."
-      },
-      {
-        "title": "DEERS (Defense Enrollment Eligibility Reporting System)",
-        "url": "https://milconnect.dmdc.osd.mil",
-        "emoji": "📋",
-        "description": "Manage your personal and family member information for military benefits eligibility."
-      },
-      {
-        "title": "eMILPO (Electronic Military Personnel Office)",
-        "url": "https://emilpo.ahrs.army.mil",
-        "emoji": "🗂️",
-        "description": "Access and manage personnel information for soldiers in the U.S. Army."
-      },
-      {
-        "title": "ATN (Army Training Network)",
-        "url": "https://atn.army.mil",
-        "emoji": "🎯",
-        "description": "Access resources and tools for Army training and professional development."
-      },
-      {
-        "title": "JKO (Joint Knowledge Online)",
-        "url": "https://jkodirect.jten.mil",
-        "emoji": "📚",
-        "description": "Access online training and education resources for military personnel."
-      }
-    ]
-  },
-  {
-    "categoryName": "Pay and Finance",
-    "links": [
-      {
-        "title": "DFAS (Defense Finance and Accounting Service)",
-        "url": "https://www.dfas.mil",
-        "emoji": "💵",
-        "description": "Manage your military pay and benefits with DFAS services."
-      },
-      {
-        "title": "Military Pay Charts",
-        "url": "https://militarypay.defense.gov",
-        "emoji": "💰",
-        "description": "View official military pay charts and related resources."
-      }
-    ]
-  },
-  {
-    "categoryName": "Health and Medical Readiness",
-    "links": [
-      {
-        "title": "TRICARE",
-        "url": "https://www.tricare.mil",
-        "emoji": "🏥",
-        "description": "Healthcare program for service members, retirees, and their families."
-      },
-      {
-        "title": "Suicide Prevention",
-        "url": "https://www.armyresilience.army.mil/suicide-prevention/",
-        "emoji": "❤️",
-        "description": "Access resources and support for suicide prevention in the Army."
-      }
-    ]
-  },
-  {
-    "categoryName": "Resources and Support",
-    "links": [
-      {
-        "title": "Army Family and MWR Programs",
-        "url": "https://www.armymwr.com",
-        "emoji": "🏡",
-        "description": "Support services for Army families and morale, welfare, and recreation programs."
-      },
-      {
-        "title": "Army Community Service (ACS)",
-        "url": "https://home.army.mil/imcom/index.php/customers/army-community-service",
-        "emoji": "🏘️",
-        "description": "Provides a wide range of support services to help soldiers and their families with everyday life."
-      },
-      {
-        "title": "Military Crisis Line",
-        "url": "https://www.veteranscrisisline.net/get-help/military-crisis-line",
-        "emoji": "☎️",
-        "description": "Confidential support and assistance for service members and veterans in crisis."
-      }
-    ]
-  },
-  {
-    "categoryName": "News and Information",
-    "links": [
-      {
-        "title": "Army Times",
-        "url": "https://www.armytimes.com",
-        "emoji": "📰",
-        "description": "Stay informed with the latest news and updates from the U.S. Army."
-      },
-      {
-        "title": "U.S. Department of Defense",
-        "url": "https://www.defense.gov",
-        "emoji": "🛡️",
-        "description": "Official site of the U.S. Department of Defense with news and resources."
-      },
-      {
-        "title": "Veterans Affairs (VA)",
-        "url": "https://www.va.gov",
-        "emoji": "💌",
-        "description": "Access benefits and services for U.S. military veterans."
-      },
-      {
-        "title": "AKOffline",
-        "url": "https://akoffline.us/",
-        "emoji": "🌐",
-        "description": "A comprehensive resource for Army knowledge and tools, available offline."
-      },
-      {
-        "title": "ArmyLinks",
-        "url": "https://armylinks.com/",
-        "emoji": "🔗",
-        "description": "A curated list of essential Army links and resources for easy access."
-      }
-    ]
-  },
-  {
-    "categoryName": "Careers and Opportunities",
-    "links": [
-      {
-        "title": "GoArmy",
-        "url": "https://www.goarmy.com",
-        "emoji": "🎖️",
-        "description": "Learn about Army careers, enlistment, and opportunities."
-      },
-      {
-        "title": "Army Reserve Careers",
-        "url": "https://www.usar.army.mil/ARCG",
-        "emoji": "👨‍✈️",
-        "description": "Explore career opportunities within the Army Reserve."
-      },
-      {
-        "title": "The Army Reserves",
-        "url": "https://www.usar.army.mil",
-        "emoji": "🏋️‍♂️",
-        "description": "Information and resources for U.S. Army Reserve soldiers."
-      },
-      {
-        "title": "The Army National Guard",
-        "url": "https://www.nationalguard.com",
-        "emoji": "🛡️",
-        "description": "Explore the National Guard and find out how to serve your community and country."
-      },
-      {
-        "title": "United States Military Academy West Point",
-        "url": "https://www.westpoint.edu",
-        "emoji": "🏫",
-        "description": "Official site of the U.S. Military Academy at West Point."
-      }
-    ]
-  },
-  {
-    "categoryName": "Legal and Regulatory",
-    "links": [
-      {
-        "title": "JAGCNet",
-        "url": "https://www.jagcnet.army.mil",
-        "emoji": "⚖️",
-        "description": "Legal resources and information for the U.S. Army JAG Corps."
-      },
-      {
-        "title": "Army Publications Directorate",
-        "url": "https://armypubs.army.mil",
-        "emoji": "📚",
-        "description": "Find Army regulations, forms, and publications."
-      },
-      {
-        "title": "MilitaryCAC",
-        "url": "https://militarycac.com",
-        "emoji": "🔐",
-        "description": "A guide to using your CAC card for military and personal access."
-      },
-      {
-        "title": "EFLIPL (Electronic Financial Liability Investigation of Property Loss)",
-        "url": "https://eflipl.army.mil",
-        "emoji": "🔍",
-        "description": "Manage and submit financial liability investigations of property loss electronically."
-      },
-      {
-        "title": "CAR (Central Army Registry)",
-        "url": "https://rdl.train.army.mil/catalog/dashboard",
-        "emoji": "📋",
-        "description": "Access and manage Army training and doctrinal publications."
-      }
-    ]
-  },
-  {
-    "categoryName": "Maintenance and Technical Support",
-    "links": [
-      {
-        "title": "PMCS (Preventive Maintenance Checks and Services)",
-        "url": "https://pmcs.swf.army.mil/",
-        "emoji": "🔧",
-        "description": "Access the Army's PMCS system for maintaining equipment and vehicles."
-      },
-      {
-        "title": "U.S. Army Acquisition Support Center",
-        "url": "https://asc.army.mil",
-        "emoji": "📊",
-        "description": "Support and resources for Army acquisition professionals."
-      },
-      {
-        "title": "PIEE (Procurement Integrated Enterprise Environment)",
-        "url": "https://piee.eb.mil/",
-        "emoji": "💼",
-        "description": "Access the procurement and enterprise support system for managing contracts and acquisitions."
-      }
-    ]
-  },
-  {
-    "categoryName": "Religious Support",
-    "links": [
-      {
-        "title": "The Army Chaplain Corps",
-        "url": "https://www.army.mil/chaplaincorps",
-        "emoji": "🙏",
-        "description": "Religious and moral support services provided by the Army Chaplain Corps."
-      },
-      {
-        "title": "Find a Church",
-        "url": "https://orthodoxyinamerica.org/",
-        "emoji": "☦️",
-        "description": "Locate churches and religious services across America."
-      }
-    ]
-  }
-]
+| Category                        | Title                                                                               | URL                                                        | Emoji  | Description                                                                                                           |
+|---------------------------------|-------------------------------------------------------------------------------------|------------------------------------------------------------|--------|-----------------------------------------------------------------------------------------------------------------------|
+| Common                          | [Military Email](https://webmail.apps.mil/mail/)                                    | https://webmail.apps.mil/mail/                             | 📧     | Access your official military email account securely online.                                                          |
+| Common                          | [MyPay](https://mypay.dfas.mil)                                                     | https://mypay.dfas.mil                                     | 💲     | Securely access and manage your pay information online.                                                               |
+| Common                          | [IPPS-A (Integrated Personnel and Pay System - Army)](https://hr.ippsa.army.mil)     | https://hr.ippsa.army.mil                                  | 💼     | Access the Army's personnel and pay system for managing soldier records.                                              |
+| Common                          | [iPERMS (Interactive Personnel Electronic Records Management System)](https://iperms.army.mil) | https://iperms.army.mil                                    | 📂     | Access and manage your official military personnel records online.                                                    |
+| Common                          | [Military OneSource](https://www.militaryonesource.mil)                             | https://www.militaryonesource.mil                          | 🌐     | A resource for military members and families offering support and information.                                        |
+| Common                          | [MEDPROS (Medical Protection System)](https://medpros.mods.army.mil)                | https://medpros.mods.army.mil                              | 🩺     | Track and manage your medical readiness status and health information.                                                |
+| Common                          | [Clothing Record](https://ism.army.mil/ism/SelfServiceServlet)                      | https://ism.army.mil/ism/SelfServiceServlet                | 👕     | Access and manage your Army clothing and individual equipment records.                                                |
+| Common                          | [ArmyIgnitED](https://www.armyignited.army.mil)                                     | https://www.armyignited.army.mil                           | 🎓     | Access Army education and training resources, manage your educational benefits, and enroll in courses.               |
+| Common                          | [Microsoft Teams](https://dod.teams.microsoft.us/)                                  | https://dod.teams.microsoft.us/                            | 💬     | Collaborate and communicate with your team through chat, video calls, and file sharing.                               |
+| Personnel and Records Management | [HRC (Human Resources Command)](https://www.hrc.army.mil)                          | https://www.hrc.army.mil                                   | 👤     | Manage your Army career through the Human Resources Command.                                                          |
+| Personnel and Records Management | [DEERS (Defense Enrollment Eligibility Reporting System)](https://milconnect.dmdc.osd.mil) | https://milconnect.dmdc.osd.mil                            | 📋     | Manage your personal and family member information for military benefits eligibility.                                 |
+| Personnel and Records Management | [eMILPO (Electronic Military Personnel Office)](https://emilpo.ahrs.army.mil)       | https://emilpo.ahrs.army.mil                               | 🗂️     | Access and manage personnel information for soldiers in the U.S. Army.                                                |
+| Personnel and Records Management | [ATN (Army Training Network)](https://atn.army.mil)                                | https://atn.army.mil                                      | 🎯     | Access resources and tools for Army training and professional development.                                            |
+| Personnel and Records Management | [JKO (Joint Knowledge Online)](https://jkodirect.jten.mil)                         | https://jkodirect.jten.mil                                 | 📚     | Access online training and education resources for military personnel.                                                |
+| Pay and Finance                 | [DFAS (Defense Finance and Accounting Service)](https://www.dfas.mil)               | https://www.dfas.mil                                       | 💵     | Manage your military pay and benefits with DFAS services.                                                             |
+| Pay and Finance                 | [Military Pay Charts](https://militarypay.defense.gov)                              | https://militarypay.defense.gov                            | 💰     | View official military pay charts and related resources.                                                              |
+| Health and Medical Readiness    | [TRICARE](https://www.tricare.mil)                                                  | https://www.tricare.mil                                    | 🏥     | Healthcare program for service members, retirees, and their families.                                                 |
+| Health and Medical Readiness    | [Suicide Prevention](https://www.armyresilience.army.mil/suicide-prevention/)       | https://www.armyresilience.army.mil/suicide-prevention/    | ❤️     | Access resources and support for suicide prevention in the Army.                                                      |
+| Resources and Support           | [Army Family and MWR Programs](https://www.armymwr.com)                             | https://www.armymwr.com                                    | 🏡     | Support services for Army families and morale, welfare, and recreation programs.                                      |
+| Resources and Support           | [Army Community Service (ACS)](https://home.army.mil/imcom/index.php/customers/army-community-service) | https://home.army.mil/imcom/index.php/customers/army-community-service | 🏘️     | Provides a wide range of support services to help soldiers and their families with everyday life.                     |
+| Resources and Support           | [Military Crisis Line](https://www.veteranscrisisline.net/get-help/military-crisis-line) | https://www.veteranscrisisline.net/get-help/military-crisis-line | ☎️     | Confidential support and assistance for service members and veterans in crisis.                                       |
+| News and Information            | [Army Times](https://www.armytimes.com)                                             | https://www.armytimes.com                                  | 📰     | Stay informed with the latest news and updates from the U.S. Army.                                                    |
+| News and Information            | [U.S. Department of Defense](https://www.defense.gov)                               | https://www.defense.gov                                    | 🛡️     | Official site of the U.S. Department of Defense with news and resources.                                              |
+| News and Information            | [Veterans Affairs (VA)](https://www.va.gov)                                         | https://www.va.gov                                         | 💌     | Access benefits and services for U.S. military veterans.                                                              |
+| News and Information            | [AKOffline](https://akoffline.us/)                                                  | https://akoffline.us/                                      | 🌐     | A comprehensive resource for Army knowledge and tools, available offline.                                             |
+| News and Information            | [ArmyLinks](https://armylinks.com/)                                                 | https://armylinks.com/                                     | 🔗     | A curated list of essential Army links and resources for easy access.                                                 |
+| Careers and Opportunities       | [GoArmy](https://www.goarmy.com)                                                    | https://www.goarmy.com                                     | 🎖️    | Learn about Army careers, enlistment, and opportunities.                                                              |
+| Careers and Opportunities       | [Army Reserve Careers](https://www.usar.army.mil/ARCG)                              | https://www.usar.army.mil/ARCG                             | 👨‍✈️   | Explore career opportunities within the Army Reserve.                                                                 |
+| Careers and Opportunities       | [The Army Reserves](https://www.usar.army.mil)                                      | https://www.usar.army.mil                                  | 🏋️‍♂️   | Information and resources for U.S. Army Reserve soldiers.                                                             |
+| Careers and Opportunities       | [The Army National Guard](https://www.nationalguard.com)                            | https://www.nationalguard.com                              | 🛡️     | Explore the National Guard and find out how to serve your community and country.                                       |
+| Careers and Opportunities       | [United States Military Academy West Point](https://www.westpoint.edu)              | https://www.westpoint.edu                                  | 🏫     | Official site of the U.S. Military Academy at West Point.                                                             |
+| Legal and Regulatory            | [JAGCNet](https://www.jagcnet.army.mil)                                             | https://www.jagcnet.army.mil                               | ⚖️     | Legal resources and information for the U.S. Army JAG Corps.                                                          |
+| Legal and Regulatory            | [Army Publications Directorate](https://armypubs.army.mil)                          | https://armypubs.army.mil                                  | 📚     | Find Army regulations, forms, and publications.                                                                       |
+| Legal and Regulatory            | [MilitaryCAC](https://militarycac.com)                                              | https://militarycac.com                                    | 🔐     | A guide to using your CAC card for military and personal access.                                                      |
+| Legal and Regulatory            | [EFLIPL (Electronic Financial Liability Investigation of Property Loss)](https://eflipl.army.mil) | https://eflipl.army.mil                                    | 🔍     | Manage and submit financial liability investigations of property loss electronically.                                |
+| Legal and Regulatory            | [CAR (Central Army Registry)](https://rdl.train.army.mil/catalog/dashboard)         | https://rdl.train.army.mil/catalog/dashboard               | 📋     | Access and manage Army training and doctrinal publications.                                                           |
+| Maintenance and Technical Support | [PMCS (Preventive Maintenance Checks and Services)](https://pmcs.swf.army.mil/)     | https://pmcs.swf.army.mil/                                 | 🔧     | Access the Army's PMCS system for maintaining equipment and vehicles.                                                 |
+| Maintenance and Technical Support | [U.S. Army Acquisition Support Center](https://asc.army.mil)                        | https://asc.army.mil                                       | 📊     | Support and resources for Army acquisition professionals.                                                             |
+| Maintenance and Technical Support | [PIEE (Procurement Integrated Enterprise Environment)](https://piee.eb.mil/)        | https://piee.eb.mil/                                       | 💼     | Access the procurement and enterprise support system for managing contracts and acquisitions.                         |
+| Religious Support               | [The Army Chaplain Corps](https://www.army.mil/chaplaincorps)                       | https://www.army.mil/chaplaincorps                         | 🙏     | Religious and moral support services provided by the Army Chaplain Corps.                                             |
+| Religious Support               | [Find a Church](https://orthodoxyinamerica.org/)                                    | https://orthodoxyinamerica.org/                            | ☦️     | Locate churches and religious services across America.                                                                |
