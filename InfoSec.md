@@ -1,9 +1,9 @@
 **User Data:**
-Reggie.Bot does not collect any personal information from users beyond standard website access and usage statistics provided by [PythonAnywhere](https://www.pythonanywhere.com/privacy_v2/) and  [Google Analytics](https://www.google.com/policies/privacy/partners/).
+Reggie.Bot does not collect any personal information from users beyond standard website access and usage statistics provided by [Google Cloud](https://cloud.google.com/terms/cloud-privacy-notice) and [Google Analytics](https://www.google.com/policies/privacy/partners/).
 
 
 **Security Measures:**
-Reggie.Bot employs standard HTTPS encryption and hosting provided by GitHub to ensure that all information is securely transmitted. Additionally, all AI requests utilize official OpenAI libraries for secure information transfer.
+Reggie.Bot employs standard HTTPS encryption throughout. The site itself is hosted by GitHub Pages and the search service runs on Google Cloud Run. Publication data is served from Supabase over a read-only key. All AI requests use the official OpenAI libraries.
 
 
 **Third-Party Services:**
