@@ -8,7 +8,7 @@ The Application collects the following when you use it:
 *   **Usage information, on the website and in the app.** The screens you open, the publications you view or download, the links you follow out, the service you have selected, and when each of these happens. On the website this is collected through Google Analytics; in the app it is collected through Firebase Analytics, which reports into the same Google Analytics property. The app is identified by a pseudonymous installation identifier that Firebase generates, along with your device model, operating system version and app version. **No advertising identifier is collected**, and none is used: the Application shows no advertising and personalises nothing.
 *   **An approximate location.** Google Analytics derives an approximate location from your IP address, on the website and in the app alike. It is used to understand where the Application is used from, in aggregate.
 *   **Crash reports, in the app.** If the app fails, a report is sent through Firebase Crashlytics containing the technical details of the failure — where in the code it happened, the type of error, and your device model, operating system version and app version. It is used to find and fix faults.
-*   **Anything you send through the contact form.** The subject, your message, and the contact details you choose to give — that field is optional, and the form works without it. A submission is recorded in the Service Provider's server logs and emailed to them, so that it can be read and, where you have given a way to reply, answered.
+*   **Anything you send through the contact form.** The subject, your message, and the contact details you choose to give — that field is optional, and the form works without it.
 
 The Application does not request, read or use your device's location. It holds no location permission on any platform, and the approximate location described above is inferred by Google from the network you connect over rather than measured by your device. It is not used to personalise content, to rank answers, or to provide any location-based feature.
 
@@ -25,7 +25,6 @@ The Application relies on these services, and only these:
 *   **Firebase Crashlytics** (app only) receives crash reports: the technical details of a failure, and the device model, operating system version and app version it happened on. See the [Firebase Privacy and Security page](https://firebase.google.com/support/privacy).
 *   **Google Cloud Run** hosts the service that answers questions, and records standard server logs. See the [Google Cloud Privacy Notice](https://cloud.google.com/terms/cloud-privacy-notice).
 *   **Supabase** serves the publication database, over a read-only key.
-*   **An email provider** carries contact form submissions to the Service Provider's inbox. Nothing else is sent this way: the questions you ask never are.
 *   **GitHub Pages** hosts the website itself.
 
 The Service Provider does not sell your information, and does not share it with anyone other than the services listed above.
@@ -46,7 +45,7 @@ Asking no questions and sending no messages means nothing is transmitted for eit
 
 **Data Retention Policy**
 
-Questions are not retained by the Service Provider. Contact form submissions are retained in the Service Provider's server logs and in the inbox they are emailed to. Analytics from the website and the app are retained by Google under Google Analytics' own retention settings, and crash reports are retained by Google under Firebase Crashlytics' own retention settings.
+Questions are not retained by the Service Provider. Contact form submissions are retained in the Service Provider's server logs. Analytics from the website and the app are retained by Google under Google Analytics' own retention settings, and crash reports are retained by Google under Firebase Crashlytics' own retention settings.
 
 If you would like data you have provided through the contact form deleted, contact kyle@ark.place and the Service Provider will respond in a reasonable time.
 
