@@ -47,13 +47,13 @@ Asking no questions and sending no messages means nothing is transmitted for eit
 
 Questions are not retained by the Service Provider. Contact form submissions are retained in the Service Provider's server logs. Analytics from the website and the app are retained by Google under Google Analytics' own retention settings, and crash reports are retained by Google under Firebase Crashlytics' own retention settings.
 
-If you would like data you have provided through the contact form deleted, contact kyle@ark.place and the Service Provider will respond in a reasonable time.
+If you would like data you have provided through the contact form deleted, contact kyle@skylines.sh and the Service Provider will respond in a reasonable time.
 
 **Children**
 
 The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
 
-The Service Provider does not knowingly collect personally identifiable information from children. The Service Provider encourages all children to never submit any personally identifiable information through the Application and/or Services. The Service Provider encourage parents and legal guardians to monitor their children's Internet usage and to help enforce this Policy by instructing their children never to provide personally identifiable information through the Application and/or Services without their permission. If you have reason to believe that a child has provided personally identifiable information to the Service Provider through the Application and/or Services, please contact the Service Provider (kyle@ark.place) so that they will be able to take the necessary actions. You must also be at least 16 years of age to consent to the processing of your personally identifiable information in your country (in some countries we may allow your parent or guardian to do so on your behalf).
+The Service Provider does not knowingly collect personally identifiable information from children. The Service Provider encourages all children to never submit any personally identifiable information through the Application and/or Services. The Service Provider encourage parents and legal guardians to monitor their children's Internet usage and to help enforce this Policy by instructing their children never to provide personally identifiable information through the Application and/or Services without their permission. If you have reason to believe that a child has provided personally identifiable information to the Service Provider through the Application and/or Services, please contact the Service Provider (kyle@skylines.sh) so that they will be able to take the necessary actions. You must also be at least 16 years of age to consent to the processing of your personally identifiable information in your country (in some countries we may allow your parent or guardian to do so on your behalf).
 
 **Sensitive Information**
 
@@ -75,4 +75,4 @@ By using the Application, you are consenting to the processing of your informati
 
 **Contact Us**
 
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at kyle@ark.place.
+If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at kyle@skylines.sh.
